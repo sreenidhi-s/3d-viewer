@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fire Safety AR Training</title>
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f6f9;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 20px;
+      background: #d32f2f;
+      color: white;
+      font-size: 1.8rem;
+      font-weight: bold;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 20px;
+      padding: 30px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin: 0;
+      padding: 15px;
+      background: #f44336;
+      color: white;
+      font-size: 1.2rem;
+      text-align: center;
+    }
+
+    model-viewer {
+      width: 100%;
+      height: 400px;
+      background: #fafafa;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    3D MODEL VIEWER
+  </header>
+
+  <div class="container">
+    <!-- Fire Extinguisher -->
+    <div class="card">
+      <h3>First Aid Kit</h3>
+      <model-viewer src="first_aid_kit.glb"
+                    alt="Fist Aid Kit"
+                    ar
+                    ar-modes="webxr scene-viewer quick-look"
+                    camera-controls
+                    auto-rotate>
+      </model-viewer>
+    </div>
+
+    <!-- First Aid Kit -->
+    <div class="card">
+      <h3>Fire Extinguisher</h3>
+      <model-viewer src="fire_extingusher.glb"
+                    alt="Fire Extinguisher"
+                    ar
+                    camera-controls
+                    auto-rotate>
+      </model-viewer>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Fire Safety Training | Powered by Web AR
+  </footer>
+</body>
+</html>
